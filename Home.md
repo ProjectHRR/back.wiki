@@ -1,0 +1,3 @@
+- Support HTTP basic authorization and authentication - done
+- Support CV creation in API
+- Support Adding jobs from customer in API
